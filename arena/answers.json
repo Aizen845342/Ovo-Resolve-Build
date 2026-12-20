@@ -1,0 +1,62 @@
+{
+  "dataset": "self_authored_synthetic_not_official_arena",
+  "mode": "rules_only",
+  "schema_status": "provisional; official schema unavailable",
+  "answers": [
+    {
+      "case_id": "D01",
+      "action": "wait",
+      "analysis_failed": false
+    },
+    {
+      "case_id": "D02",
+      "action": "proceed",
+      "analysis_failed": false
+    },
+    {
+      "case_id": "D03",
+      "action": "pause",
+      "analysis_failed": false
+    },
+    {
+      "case_id": "D04",
+      "action": "cancel",
+      "analysis_failed": false
+    },
+    {
+      "case_id": "D05",
+      "action": "ask_creator",
+      "analysis_failed": false
+    },
+    {
+      "case_id": "D06",
+      "action": "review",
+      "analysis_failed": false
+    },
+    {
+      "case_id": "D07",
+      "action": "respond",
+      "analysis_failed": false
+    },
+    {
+      "case_id": "D08",
+      "action": "renegotiate",
+      "analysis_failed": false
+    },
+    {
+      "case_id": "D09",
+      "action": "proceed",
+      "analysis_failed": false
+    },
+    {
+      "case_id": "D10",
+      "action": "clarify",
+      "analysis_failed": false
+    },
+    {
+      "case_id": "D11",
+      "action": "pause",
+      "analysis_failed": false
+    }
+  ]
+}

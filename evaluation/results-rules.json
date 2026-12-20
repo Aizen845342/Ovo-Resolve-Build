@@ -1,0 +1,201 @@
+{
+  "mode": "rules_only",
+  "dataset": "self_authored_synthetic_not_official_arena",
+  "cases": 11,
+  "correct": 11,
+  "accuracy": 1.0,
+  "baseline_correct": 11,
+  "evidence_checks_passed": 11,
+  "analysis_failures": 0,
+  "paired_contrasts_passed": 3,
+  "paired_contrasts_total": 3,
+  "results": [
+    {
+      "case_id": "D01",
+      "expected": "wait",
+      "actual": {
+        "action": "wait",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "baseline": {
+        "action": "wait",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "D02",
+      "expected": "proceed",
+      "actual": {
+        "action": "proceed",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "baseline": {
+        "action": "proceed",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "D03",
+      "expected": "pause",
+      "actual": {
+        "action": "pause",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "baseline": {
+        "action": "pause",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "D04",
+      "expected": "cancel",
+      "actual": {
+        "action": "cancel",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "baseline": {
+        "action": "cancel",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "D05",
+      "expected": "ask_creator",
+      "actual": {
+        "action": "ask_creator",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "baseline": {
+        "action": "ask_creator",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "D06",
+      "expected": "review",
+      "actual": {
+        "action": "review",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "baseline": {
+        "action": "review",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "D07",
+      "expected": "respond",
+      "actual": {
+        "action": "respond",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "baseline": {
+        "action": "respond",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "D08",
+      "expected": "renegotiate",
+      "actual": {
+        "action": "renegotiate",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "baseline": {
+        "action": "renegotiate",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "D09",
+      "expected": "proceed",
+      "actual": {
+        "action": "proceed",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "baseline": {
+        "action": "proceed",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "D10",
+      "expected": "clarify",
+      "actual": {
+        "action": "clarify",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "baseline": {
+        "action": "clarify",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "elapsed_ms": 0
+    },
+    {
+      "case_id": "D11",
+      "expected": "pause",
+      "actual": {
+        "action": "pause",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "baseline": {
+        "action": "pause",
+        "correct": true,
+        "evidence_ok": true,
+        "analysis_failed": false
+      },
+      "elapsed_ms": 0
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVO Resolve</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <div>
+            <h1>OVO RESOLVE</h1>
+            <p>Intelligent deal recovery workspace</p>
+        </div>
+        <span id="connection-status" class="connection">Connecting...</span>
+    </header>
+    <main>
+        <section class="intake">
+            <h2>Deal Intake</h2>
+            <label for="sample">Load Synthetic Scenario</label>
+            <select id="sample">
+                <option value="">Custom conversation</option>
+                <option value="pending">Pending legal approval</option>
+                <option value="approved">Resolved approval</option>
+                <option value="hold">Contact restriction</option>
+                <option value="cancelled">Cancelled campaign</option>
+                <option value="choice">Creator confirmation needed</option>
+                <option value="private">Private creator decision</option>
+                <option value="deadline">Deadline at risk</option>
+            </select>
+            <div class="fields">
+                <div>
+                    <label for="brand">Brand Name</label>
+                    <input id="brand" type="text" placeholder="Nova Fitness">
+                </div>
+                <div>
+                    <label for="creator">Creator Name</label>
+                    <input id="creator" type="text" placeholder="Alex">
+                </div>
+            </div>
+            <label for="email-file">Import Synthetic Email (.eml)</label>
+            <input type="file" id="email-file" accept=".eml">
+            <label for="mode">Input Type</label>
+            <select id="mode">
+                <option value="thread">Conversation thread</option>
+                <option value="email">Single synthetic brand email</option>
+            </select>
+            <label for="conversation">Conversation or Email</label>
+            <textarea id="conversation" rows="8"
+                placeholder="Brand: We're waiting for legal approval..."></textarea>
+            <p class="hint">
+                Synthetic data only. Enter one message per line with
+                Brand:, Creator:, or Manager:. Thread timestamps are simulated.
+            </p>
+            <h3>Schedule Constraints <small>Optional</small></h3>
+            <label for="deadline">Launch Deadline (Local Time)</label>
+            <input id="deadline" type="datetime-local">
+            <div class="fields duration-fields">
+                <div>
+                    <label for="production-hours">Production Hours</label>
+                    <input id="production-hours" type="number" min="0" step="0.5">
+                </div>
+                <div>
+                    <label for="review-hours">Review Hours</label>
+                    <input id="review-hours" type="number" min="0" step="0.5">
+                </div>
+                <div>
+                    <label for="revision-hours">Revision Hours</label>
+                    <input id="revision-hours" type="number" min="0" step="0.5">
+                </div>
+            </div>
+            <label class="checkbox-label">
+                <input type="checkbox" id="allow-disclosure">
+                Creator choice disclosure authorized
+            </label>
+            <button id="analyze-btn">Analyze Deal</button>
+            <p id="feedback" role="status" class="hint"></p>
+        </section>
+        <div class="results">
+            <section class="decision-card">
+                <h2>Recommended Action</h2>
+                <div id="action" aria-live="polite">Awaiting Analysis</div>
+                <p id="reason">Submit a synthetic conversation to begin.</p>
+                <h3>What To Do Next</h3>
+                <p id="next-step">A recommendation will appear here.</p>
+            </section>
+            <section>
+                <h2>Deal State</h2>
+                <div id="state">No analysis available.</div>
+            </section>
+            <section id="schedule-panel" hidden>
+                <h2>Deadline Feasibility</h2>
+                <div id="schedule-result"></div>
+            </section>
+            <section>
+                <h2>Verified Evidence</h2>
+                <div id="evidence">No evidence extracted yet.</div>
+            </section>
+            <section>
+                <h2>Suggested Reply</h2>
+                <p id="draft">No draft generated.</p>
+            </section>
+        </div>
+        <section class="timeline-panel">
+            <h2>Recovery Timeline</h2>
+            <div id="timeline">Verified events will appear here.</div>
+        </section>
+    </main>
+</body>
+</html>
